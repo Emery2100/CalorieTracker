@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct CalorieTrackerApp: App {
@@ -21,5 +22,9 @@ struct CalorieTrackerApp: App {
                     .environmentObject(authViewModel)
             }
         }
+        .modelContainer(for: [
+            Meal.self,
+            UserProfile.self
+        ])
     }
 }
